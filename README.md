@@ -14,9 +14,9 @@ This design is useful because the population is visibly non-normal. It lets the 
 
 For independent observations with population standard deviation \(\sigma\), the standard error of the sample mean is
 
-\[
-SE(\bar{X}) = \frac{\sigma}{\sqrt{n}},
-\]
+$$
+SE(\bar{X}) = \frac{\sigma}{\sqrt{n}}
+$$
 
 where \(n\) is the number of observations in each sample. As \(n\) increases, the sample means are expected to cluster more tightly around the population mean. Under the usual CLT conditions, their distribution also approaches a normal shape. The theorem describes the sampling distribution of the mean; it does not say that the original population becomes normal.
 
